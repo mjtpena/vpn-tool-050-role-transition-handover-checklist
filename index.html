@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Generate and track a high-quality role transition handover checklist in-browser." />
+  <title>Role Transition Handover Checklist</title>
+  <link rel="stylesheet" href="./assets/tool.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="topbar">
+      <a href="./">&larr; Back to Local Tools</a>
+      <span class="badge">Leadership</span>
+    </div>
+
+    <div class="card">
+      <h1 id="tool-title"></h1>
+      <p class="subtitle" id="tool-description"></p>
+      <div id="app"></div>
+    </div>
+
+    <div class="footer-note">Static browser utility for VPN-restricted environments (no installation required).</div>
+  </div>
+
+  <script>
+    window.TOOL_CONFIG = {"title": "Role Transition Handover Checklist", "description": "Generate and track a high-quality role transition handover checklist in-browser.", "category": "Leadership", "type": "checklist", "sections": [{"name": "Preparation", "items": [{"text": "Stakeholders and owner identified", "required": true}, {"text": "Timeline and milestones set", "required": true}, {"text": "Communication plan drafted", "required": true}, {"text": "Critical knowledge transfer completed", "required": true}, {"text": "Successors acknowledged ownership", "required": true}]}, {"name": "Execution", "items": [{"text": "Actions tracked with due dates", "required": true}, {"text": "Dependencies resolved promptly", "required": true}, {"text": "Escalation path confirmed", "required": false}]}, {"name": "Quality", "items": [{"text": "Feedback captured from participants", "required": false}, {"text": "Artifacts saved for reuse", "required": false}]}]};
+  </script>
+  <script src="./assets/tool-core.js"></script>
+</body>
+</html>
